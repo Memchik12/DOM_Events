@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Title</title>
+</head>
+<body style="background-color: antiquewhite;">
+<div id="app">
+    <p>Enter your name (name can't contain digits):</p>
+    <input id="userNameInput" type="text">
+</div>
+<script>
+    const userNameInput = document.getElementById('userNameInput');
+
+    userNameInput.addEventListener('input', function() {
+        const digitsRegex = /\d/g;
+
+        // Замінюємо всі знайдені цифри на порожній рядок (видаляємо їх)
+        this.value = this.value.replace(digitsRegex, '');
+    });
+
+</script>
+</body>
+</html>
